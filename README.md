@@ -1,6 +1,6 @@
-# Machine Learning Index
+# Happiness Machine Learning Index
 
-CS222 team project: Machine Learning Index.
+CS222 team project: Happiness Machine Learning Index.
 
 ## Team
 
