@@ -37,7 +37,7 @@ export default function ExplorerPage() {
   }
   return <>
     <div className="page-heading"><p className="eyebrow">COUNTRY EXPLORER</p><h1>A closer look at happiness.</h1><p className="intro">Explore a country's reported happiness score and the six indicators that help put it in context.</p></div>
-    <aside className="demo-banner"><strong>Local demo · 2019</strong> Uses 99 country rows supplied in the team conversation. This is a partial dataset; backend integration is pending.</aside>
+    <aside className="demo-banner"><strong>Local demo · 2019</strong> Uses all 156 country rows from 2019.csv. Backend integration is pending.</aside>
     <section className="search-panel" aria-labelledby="search-heading">
       <form onSubmit={event => { event.preventDefault(); void select(open && active >= 0 ? matches[active] : query.trim()); }}>
         <label id="search-heading" htmlFor="country-search">Find a country</label>

@@ -1,0 +1,12 @@
+{
+  "model": "Linear regression",
+  "intercept": 1.7952,
+  "coefficients": {
+    "gdp_per_capita": 0.7754,
+    "social_support": 1.1242,
+    "healthy_life_expectancy": 1.0781,
+    "freedom": 1.4548,
+    "generosity": 0.4898,
+    "perceptions_of_corruption": 0.9723
+  }
+}

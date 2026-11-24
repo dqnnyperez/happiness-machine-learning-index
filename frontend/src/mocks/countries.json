@@ -1285,5 +1285,746 @@
       "generosity": 0.154,
       "perceptions_of_corruption": 0.09
     }
+  },
+  {
+    "name": "Nepal",
+    "year": 2019,
+    "lifeLadder": 4.913,
+    "indicators": {
+      "gdp_per_capita": 0.446,
+      "social_support": 1.226,
+      "healthy_life_expectancy": 0.677,
+      "freedom": 0.439,
+      "generosity": 0.285,
+      "perceptions_of_corruption": 0.089
+    }
+  },
+  {
+    "name": "Jordan",
+    "year": 2019,
+    "lifeLadder": 4.906,
+    "indicators": {
+      "gdp_per_capita": 0.837,
+      "social_support": 1.225,
+      "healthy_life_expectancy": 0.815,
+      "freedom": 0.383,
+      "generosity": 0.11,
+      "perceptions_of_corruption": 0.13
+    }
+  },
+  {
+    "name": "Benin",
+    "year": 2019,
+    "lifeLadder": 4.883,
+    "indicators": {
+      "gdp_per_capita": 0.393,
+      "social_support": 0.437,
+      "healthy_life_expectancy": 0.397,
+      "freedom": 0.349,
+      "generosity": 0.175,
+      "perceptions_of_corruption": 0.082
+    }
+  },
+  {
+    "name": "Congo (Brazzaville)",
+    "year": 2019,
+    "lifeLadder": 4.812,
+    "indicators": {
+      "gdp_per_capita": 0.673,
+      "social_support": 0.799,
+      "healthy_life_expectancy": 0.508,
+      "freedom": 0.372,
+      "generosity": 0.105,
+      "perceptions_of_corruption": 0.093
+    }
+  },
+  {
+    "name": "Gabon",
+    "year": 2019,
+    "lifeLadder": 4.799,
+    "indicators": {
+      "gdp_per_capita": 1.057,
+      "social_support": 1.183,
+      "healthy_life_expectancy": 0.571,
+      "freedom": 0.295,
+      "generosity": 0.043,
+      "perceptions_of_corruption": 0.055
+    }
+  },
+  {
+    "name": "Laos",
+    "year": 2019,
+    "lifeLadder": 4.796,
+    "indicators": {
+      "gdp_per_capita": 0.764,
+      "social_support": 1.03,
+      "healthy_life_expectancy": 0.551,
+      "freedom": 0.547,
+      "generosity": 0.266,
+      "perceptions_of_corruption": 0.164
+    }
+  },
+  {
+    "name": "South Africa",
+    "year": 2019,
+    "lifeLadder": 4.722,
+    "indicators": {
+      "gdp_per_capita": 0.96,
+      "social_support": 1.351,
+      "healthy_life_expectancy": 0.469,
+      "freedom": 0.389,
+      "generosity": 0.13,
+      "perceptions_of_corruption": 0.055
+    }
+  },
+  {
+    "name": "Albania",
+    "year": 2019,
+    "lifeLadder": 4.719,
+    "indicators": {
+      "gdp_per_capita": 0.947,
+      "social_support": 0.848,
+      "healthy_life_expectancy": 0.874,
+      "freedom": 0.383,
+      "generosity": 0.178,
+      "perceptions_of_corruption": 0.027
+    }
+  },
+  {
+    "name": "Venezuela",
+    "year": 2019,
+    "lifeLadder": 4.707,
+    "indicators": {
+      "gdp_per_capita": 0.96,
+      "social_support": 1.427,
+      "healthy_life_expectancy": 0.805,
+      "freedom": 0.154,
+      "generosity": 0.064,
+      "perceptions_of_corruption": 0.047
+    }
+  },
+  {
+    "name": "Cambodia",
+    "year": 2019,
+    "lifeLadder": 4.7,
+    "indicators": {
+      "gdp_per_capita": 0.574,
+      "social_support": 1.122,
+      "healthy_life_expectancy": 0.637,
+      "freedom": 0.609,
+      "generosity": 0.232,
+      "perceptions_of_corruption": 0.062
+    }
+  },
+  {
+    "name": "Palestinian Territories",
+    "year": 2019,
+    "lifeLadder": 4.696,
+    "indicators": {
+      "gdp_per_capita": 0.657,
+      "social_support": 1.247,
+      "healthy_life_expectancy": 0.672,
+      "freedom": 0.225,
+      "generosity": 0.103,
+      "perceptions_of_corruption": 0.066
+    }
+  },
+  {
+    "name": "Senegal",
+    "year": 2019,
+    "lifeLadder": 4.681,
+    "indicators": {
+      "gdp_per_capita": 0.45,
+      "social_support": 1.134,
+      "healthy_life_expectancy": 0.571,
+      "freedom": 0.292,
+      "generosity": 0.153,
+      "perceptions_of_corruption": 0.072
+    }
+  },
+  {
+    "name": "Somalia",
+    "year": 2019,
+    "lifeLadder": 4.668,
+    "indicators": {
+      "gdp_per_capita": 0.0,
+      "social_support": 0.698,
+      "healthy_life_expectancy": 0.268,
+      "freedom": 0.559,
+      "generosity": 0.243,
+      "perceptions_of_corruption": 0.27
+    }
+  },
+  {
+    "name": "Namibia",
+    "year": 2019,
+    "lifeLadder": 4.639,
+    "indicators": {
+      "gdp_per_capita": 0.879,
+      "social_support": 1.313,
+      "healthy_life_expectancy": 0.477,
+      "freedom": 0.401,
+      "generosity": 0.07,
+      "perceptions_of_corruption": 0.056
+    }
+  },
+  {
+    "name": "Niger",
+    "year": 2019,
+    "lifeLadder": 4.628,
+    "indicators": {
+      "gdp_per_capita": 0.138,
+      "social_support": 0.774,
+      "healthy_life_expectancy": 0.366,
+      "freedom": 0.318,
+      "generosity": 0.188,
+      "perceptions_of_corruption": 0.102
+    }
+  },
+  {
+    "name": "Burkina Faso",
+    "year": 2019,
+    "lifeLadder": 4.587,
+    "indicators": {
+      "gdp_per_capita": 0.331,
+      "social_support": 1.056,
+      "healthy_life_expectancy": 0.38,
+      "freedom": 0.255,
+      "generosity": 0.177,
+      "perceptions_of_corruption": 0.113
+    }
+  },
+  {
+    "name": "Armenia",
+    "year": 2019,
+    "lifeLadder": 4.559,
+    "indicators": {
+      "gdp_per_capita": 0.85,
+      "social_support": 1.055,
+      "healthy_life_expectancy": 0.815,
+      "freedom": 0.283,
+      "generosity": 0.095,
+      "perceptions_of_corruption": 0.064
+    }
+  },
+  {
+    "name": "Iran",
+    "year": 2019,
+    "lifeLadder": 4.548,
+    "indicators": {
+      "gdp_per_capita": 1.1,
+      "social_support": 0.842,
+      "healthy_life_expectancy": 0.785,
+      "freedom": 0.305,
+      "generosity": 0.27,
+      "perceptions_of_corruption": 0.125
+    }
+  },
+  {
+    "name": "Guinea",
+    "year": 2019,
+    "lifeLadder": 4.534,
+    "indicators": {
+      "gdp_per_capita": 0.38,
+      "social_support": 0.829,
+      "healthy_life_expectancy": 0.375,
+      "freedom": 0.332,
+      "generosity": 0.207,
+      "perceptions_of_corruption": 0.086
+    }
+  },
+  {
+    "name": "Georgia",
+    "year": 2019,
+    "lifeLadder": 4.519,
+    "indicators": {
+      "gdp_per_capita": 0.886,
+      "social_support": 0.666,
+      "healthy_life_expectancy": 0.752,
+      "freedom": 0.346,
+      "generosity": 0.043,
+      "perceptions_of_corruption": 0.164
+    }
+  },
+  {
+    "name": "Gambia",
+    "year": 2019,
+    "lifeLadder": 4.516,
+    "indicators": {
+      "gdp_per_capita": 0.308,
+      "social_support": 0.939,
+      "healthy_life_expectancy": 0.428,
+      "freedom": 0.382,
+      "generosity": 0.269,
+      "perceptions_of_corruption": 0.167
+    }
+  },
+  {
+    "name": "Kenya",
+    "year": 2019,
+    "lifeLadder": 4.509,
+    "indicators": {
+      "gdp_per_capita": 0.512,
+      "social_support": 0.983,
+      "healthy_life_expectancy": 0.581,
+      "freedom": 0.431,
+      "generosity": 0.372,
+      "perceptions_of_corruption": 0.053
+    }
+  },
+  {
+    "name": "Mauritania",
+    "year": 2019,
+    "lifeLadder": 4.49,
+    "indicators": {
+      "gdp_per_capita": 0.57,
+      "social_support": 1.167,
+      "healthy_life_expectancy": 0.489,
+      "freedom": 0.066,
+      "generosity": 0.106,
+      "perceptions_of_corruption": 0.088
+    }
+  },
+  {
+    "name": "Mozambique",
+    "year": 2019,
+    "lifeLadder": 4.466,
+    "indicators": {
+      "gdp_per_capita": 0.204,
+      "social_support": 0.986,
+      "healthy_life_expectancy": 0.39,
+      "freedom": 0.494,
+      "generosity": 0.197,
+      "perceptions_of_corruption": 0.138
+    }
+  },
+  {
+    "name": "Tunisia",
+    "year": 2019,
+    "lifeLadder": 4.461,
+    "indicators": {
+      "gdp_per_capita": 0.921,
+      "social_support": 1.0,
+      "healthy_life_expectancy": 0.815,
+      "freedom": 0.167,
+      "generosity": 0.059,
+      "perceptions_of_corruption": 0.055
+    }
+  },
+  {
+    "name": "Bangladesh",
+    "year": 2019,
+    "lifeLadder": 4.456,
+    "indicators": {
+      "gdp_per_capita": 0.562,
+      "social_support": 0.928,
+      "healthy_life_expectancy": 0.723,
+      "freedom": 0.527,
+      "generosity": 0.166,
+      "perceptions_of_corruption": 0.143
+    }
+  },
+  {
+    "name": "Iraq",
+    "year": 2019,
+    "lifeLadder": 4.437,
+    "indicators": {
+      "gdp_per_capita": 1.043,
+      "social_support": 0.98,
+      "healthy_life_expectancy": 0.574,
+      "freedom": 0.241,
+      "generosity": 0.148,
+      "perceptions_of_corruption": 0.089
+    }
+  },
+  {
+    "name": "Congo (Kinshasa)",
+    "year": 2019,
+    "lifeLadder": 4.418,
+    "indicators": {
+      "gdp_per_capita": 0.094,
+      "social_support": 1.125,
+      "healthy_life_expectancy": 0.357,
+      "freedom": 0.269,
+      "generosity": 0.212,
+      "perceptions_of_corruption": 0.053
+    }
+  },
+  {
+    "name": "Mali",
+    "year": 2019,
+    "lifeLadder": 4.39,
+    "indicators": {
+      "gdp_per_capita": 0.385,
+      "social_support": 1.105,
+      "healthy_life_expectancy": 0.308,
+      "freedom": 0.327,
+      "generosity": 0.153,
+      "perceptions_of_corruption": 0.052
+    }
+  },
+  {
+    "name": "Sierra Leone",
+    "year": 2019,
+    "lifeLadder": 4.374,
+    "indicators": {
+      "gdp_per_capita": 0.268,
+      "social_support": 0.841,
+      "healthy_life_expectancy": 0.242,
+      "freedom": 0.309,
+      "generosity": 0.252,
+      "perceptions_of_corruption": 0.045
+    }
+  },
+  {
+    "name": "Sri Lanka",
+    "year": 2019,
+    "lifeLadder": 4.366,
+    "indicators": {
+      "gdp_per_capita": 0.949,
+      "social_support": 1.265,
+      "healthy_life_expectancy": 0.831,
+      "freedom": 0.47,
+      "generosity": 0.244,
+      "perceptions_of_corruption": 0.047
+    }
+  },
+  {
+    "name": "Myanmar",
+    "year": 2019,
+    "lifeLadder": 4.36,
+    "indicators": {
+      "gdp_per_capita": 0.71,
+      "social_support": 1.181,
+      "healthy_life_expectancy": 0.555,
+      "freedom": 0.525,
+      "generosity": 0.566,
+      "perceptions_of_corruption": 0.172
+    }
+  },
+  {
+    "name": "Chad",
+    "year": 2019,
+    "lifeLadder": 4.35,
+    "indicators": {
+      "gdp_per_capita": 0.35,
+      "social_support": 0.766,
+      "healthy_life_expectancy": 0.192,
+      "freedom": 0.174,
+      "generosity": 0.198,
+      "perceptions_of_corruption": 0.078
+    }
+  },
+  {
+    "name": "Ukraine",
+    "year": 2019,
+    "lifeLadder": 4.332,
+    "indicators": {
+      "gdp_per_capita": 0.82,
+      "social_support": 1.39,
+      "healthy_life_expectancy": 0.739,
+      "freedom": 0.178,
+      "generosity": 0.187,
+      "perceptions_of_corruption": 0.01
+    }
+  },
+  {
+    "name": "Ethiopia",
+    "year": 2019,
+    "lifeLadder": 4.286,
+    "indicators": {
+      "gdp_per_capita": 0.336,
+      "social_support": 1.033,
+      "healthy_life_expectancy": 0.532,
+      "freedom": 0.344,
+      "generosity": 0.209,
+      "perceptions_of_corruption": 0.1
+    }
+  },
+  {
+    "name": "Swaziland",
+    "year": 2019,
+    "lifeLadder": 4.212,
+    "indicators": {
+      "gdp_per_capita": 0.811,
+      "social_support": 1.149,
+      "healthy_life_expectancy": 0.0,
+      "freedom": 0.313,
+      "generosity": 0.074,
+      "perceptions_of_corruption": 0.135
+    }
+  },
+  {
+    "name": "Uganda",
+    "year": 2019,
+    "lifeLadder": 4.189,
+    "indicators": {
+      "gdp_per_capita": 0.332,
+      "social_support": 1.069,
+      "healthy_life_expectancy": 0.443,
+      "freedom": 0.356,
+      "generosity": 0.252,
+      "perceptions_of_corruption": 0.06
+    }
+  },
+  {
+    "name": "Egypt",
+    "year": 2019,
+    "lifeLadder": 4.166,
+    "indicators": {
+      "gdp_per_capita": 0.913,
+      "social_support": 1.039,
+      "healthy_life_expectancy": 0.644,
+      "freedom": 0.241,
+      "generosity": 0.076,
+      "perceptions_of_corruption": 0.067
+    }
+  },
+  {
+    "name": "Zambia",
+    "year": 2019,
+    "lifeLadder": 4.107,
+    "indicators": {
+      "gdp_per_capita": 0.578,
+      "social_support": 1.058,
+      "healthy_life_expectancy": 0.426,
+      "freedom": 0.431,
+      "generosity": 0.247,
+      "perceptions_of_corruption": 0.087
+    }
+  },
+  {
+    "name": "Togo",
+    "year": 2019,
+    "lifeLadder": 4.085,
+    "indicators": {
+      "gdp_per_capita": 0.275,
+      "social_support": 0.572,
+      "healthy_life_expectancy": 0.41,
+      "freedom": 0.293,
+      "generosity": 0.177,
+      "perceptions_of_corruption": 0.085
+    }
+  },
+  {
+    "name": "India",
+    "year": 2019,
+    "lifeLadder": 4.015,
+    "indicators": {
+      "gdp_per_capita": 0.755,
+      "social_support": 0.765,
+      "healthy_life_expectancy": 0.588,
+      "freedom": 0.498,
+      "generosity": 0.2,
+      "perceptions_of_corruption": 0.085
+    }
+  },
+  {
+    "name": "Liberia",
+    "year": 2019,
+    "lifeLadder": 3.975,
+    "indicators": {
+      "gdp_per_capita": 0.073,
+      "social_support": 0.922,
+      "healthy_life_expectancy": 0.443,
+      "freedom": 0.37,
+      "generosity": 0.233,
+      "perceptions_of_corruption": 0.033
+    }
+  },
+  {
+    "name": "Comoros",
+    "year": 2019,
+    "lifeLadder": 3.973,
+    "indicators": {
+      "gdp_per_capita": 0.274,
+      "social_support": 0.757,
+      "healthy_life_expectancy": 0.505,
+      "freedom": 0.142,
+      "generosity": 0.275,
+      "perceptions_of_corruption": 0.078
+    }
+  },
+  {
+    "name": "Madagascar",
+    "year": 2019,
+    "lifeLadder": 3.933,
+    "indicators": {
+      "gdp_per_capita": 0.274,
+      "social_support": 0.916,
+      "healthy_life_expectancy": 0.555,
+      "freedom": 0.148,
+      "generosity": 0.169,
+      "perceptions_of_corruption": 0.041
+    }
+  },
+  {
+    "name": "Lesotho",
+    "year": 2019,
+    "lifeLadder": 3.802,
+    "indicators": {
+      "gdp_per_capita": 0.489,
+      "social_support": 1.169,
+      "healthy_life_expectancy": 0.168,
+      "freedom": 0.359,
+      "generosity": 0.107,
+      "perceptions_of_corruption": 0.093
+    }
+  },
+  {
+    "name": "Burundi",
+    "year": 2019,
+    "lifeLadder": 3.775,
+    "indicators": {
+      "gdp_per_capita": 0.046,
+      "social_support": 0.447,
+      "healthy_life_expectancy": 0.38,
+      "freedom": 0.22,
+      "generosity": 0.176,
+      "perceptions_of_corruption": 0.18
+    }
+  },
+  {
+    "name": "Zimbabwe",
+    "year": 2019,
+    "lifeLadder": 3.663,
+    "indicators": {
+      "gdp_per_capita": 0.366,
+      "social_support": 1.114,
+      "healthy_life_expectancy": 0.433,
+      "freedom": 0.361,
+      "generosity": 0.151,
+      "perceptions_of_corruption": 0.089
+    }
+  },
+  {
+    "name": "Haiti",
+    "year": 2019,
+    "lifeLadder": 3.597,
+    "indicators": {
+      "gdp_per_capita": 0.323,
+      "social_support": 0.688,
+      "healthy_life_expectancy": 0.449,
+      "freedom": 0.026,
+      "generosity": 0.419,
+      "perceptions_of_corruption": 0.11
+    }
+  },
+  {
+    "name": "Botswana",
+    "year": 2019,
+    "lifeLadder": 3.488,
+    "indicators": {
+      "gdp_per_capita": 1.041,
+      "social_support": 1.145,
+      "healthy_life_expectancy": 0.538,
+      "freedom": 0.455,
+      "generosity": 0.025,
+      "perceptions_of_corruption": 0.1
+    }
+  },
+  {
+    "name": "Syria",
+    "year": 2019,
+    "lifeLadder": 3.462,
+    "indicators": {
+      "gdp_per_capita": 0.619,
+      "social_support": 0.378,
+      "healthy_life_expectancy": 0.44,
+      "freedom": 0.013,
+      "generosity": 0.331,
+      "perceptions_of_corruption": 0.141
+    }
+  },
+  {
+    "name": "Malawi",
+    "year": 2019,
+    "lifeLadder": 3.41,
+    "indicators": {
+      "gdp_per_capita": 0.191,
+      "social_support": 0.56,
+      "healthy_life_expectancy": 0.495,
+      "freedom": 0.443,
+      "generosity": 0.218,
+      "perceptions_of_corruption": 0.089
+    }
+  },
+  {
+    "name": "Yemen",
+    "year": 2019,
+    "lifeLadder": 3.38,
+    "indicators": {
+      "gdp_per_capita": 0.287,
+      "social_support": 1.163,
+      "healthy_life_expectancy": 0.463,
+      "freedom": 0.143,
+      "generosity": 0.108,
+      "perceptions_of_corruption": 0.077
+    }
+  },
+  {
+    "name": "Rwanda",
+    "year": 2019,
+    "lifeLadder": 3.334,
+    "indicators": {
+      "gdp_per_capita": 0.359,
+      "social_support": 0.711,
+      "healthy_life_expectancy": 0.614,
+      "freedom": 0.555,
+      "generosity": 0.217,
+      "perceptions_of_corruption": 0.411
+    }
+  },
+  {
+    "name": "Tanzania",
+    "year": 2019,
+    "lifeLadder": 3.231,
+    "indicators": {
+      "gdp_per_capita": 0.476,
+      "social_support": 0.885,
+      "healthy_life_expectancy": 0.499,
+      "freedom": 0.417,
+      "generosity": 0.276,
+      "perceptions_of_corruption": 0.147
+    }
+  },
+  {
+    "name": "Afghanistan",
+    "year": 2019,
+    "lifeLadder": 3.203,
+    "indicators": {
+      "gdp_per_capita": 0.35,
+      "social_support": 0.517,
+      "healthy_life_expectancy": 0.361,
+      "freedom": 0.0,
+      "generosity": 0.158,
+      "perceptions_of_corruption": 0.025
+    }
+  },
+  {
+    "name": "Central African Republic",
+    "year": 2019,
+    "lifeLadder": 3.083,
+    "indicators": {
+      "gdp_per_capita": 0.026,
+      "social_support": 0.0,
+      "healthy_life_expectancy": 0.105,
+      "freedom": 0.225,
+      "generosity": 0.235,
+      "perceptions_of_corruption": 0.035
+    }
+  },
+  {
+    "name": "South Sudan",
+    "year": 2019,
+    "lifeLadder": 2.853,
+    "indicators": {
+      "gdp_per_capita": 0.306,
+      "social_support": 0.575,
+      "healthy_life_expectancy": 0.295,
+      "freedom": 0.01,
+      "generosity": 0.202,
+      "perceptions_of_corruption": 0.091
+    }
   }
 ]

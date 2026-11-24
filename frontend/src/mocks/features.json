@@ -1,0 +1,68 @@
+[
+  {
+    "name": "gdp_per_capita",
+    "label": "GDP per capita",
+    "unit": "Score contribution",
+    "definition": "Contribution associated with economic output per person; not GDP in dollars.",
+    "min": 0.0,
+    "max": 1.684,
+    "median": 0.96,
+    "mean": 0.905,
+    "step": 0.01684
+  },
+  {
+    "name": "social_support",
+    "label": "Social support",
+    "unit": "Score contribution",
+    "definition": "Contribution associated with having someone to count on.",
+    "min": 0.0,
+    "max": 1.624,
+    "median": 1.272,
+    "mean": 1.209,
+    "step": 0.01624
+  },
+  {
+    "name": "healthy_life_expectancy",
+    "label": "Healthy life expectancy",
+    "unit": "Score contribution",
+    "definition": "Contribution associated with healthy lifespan; not a number of years.",
+    "min": 0.0,
+    "max": 1.141,
+    "median": 0.789,
+    "mean": 0.725,
+    "step": 0.01141
+  },
+  {
+    "name": "freedom",
+    "label": "Freedom to make life choices",
+    "unit": "Score contribution",
+    "definition": "Contribution associated with freedom to choose how to live.",
+    "min": 0.0,
+    "max": 0.631,
+    "median": 0.417,
+    "mean": 0.393,
+    "step": 0.00631
+  },
+  {
+    "name": "generosity",
+    "label": "Generosity",
+    "unit": "Score contribution",
+    "definition": "Contribution associated with generosity.",
+    "min": 0.0,
+    "max": 0.566,
+    "median": 0.177,
+    "mean": 0.185,
+    "step": 0.00566
+  },
+  {
+    "name": "perceptions_of_corruption",
+    "label": "Perceptions of corruption",
+    "unit": "Score contribution",
+    "definition": "Contribution associated with perceptions of corruption; not a corruption percentage.",
+    "min": 0.0,
+    "max": 0.453,
+    "median": 0.085,
+    "mean": 0.111,
+    "step": 0.00453
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "model": "Random forest",
+    "feature": "gdp_per_capita",
+    "importance": 0.0784,
+    "std": 0.0434
+  },
+  {
+    "model": "Random forest",
+    "feature": "social_support",
+    "importance": 0.285,
+    "std": 0.0821
+  },
+  {
+    "model": "Random forest",
+    "feature": "healthy_life_expectancy",
+    "importance": 0.0186,
+    "std": 0.0296
+  },
+  {
+    "model": "Random forest",
+    "feature": "freedom",
+    "importance": 0.0254,
+    "std": 0.0196
+  },
+  {
+    "model": "Random forest",
+    "feature": "generosity",
+    "importance": -0.0039,
+    "std": 0.0043
+  },
+  {
+    "model": "Random forest",
+    "feature": "perceptions_of_corruption",
+    "importance": -0.0142,
+    "std": 0.0101
+  },
+  {
+    "model": "Linear regression",
+    "feature": "gdp_per_capita",
+    "importance": 0.0603,
+    "std": 0.0653
+  },
+  {
+    "model": "Linear regression",
+    "feature": "social_support",
+    "importance": 0.0668,
+    "std": 0.0556
+  },
+  {
+    "model": "Linear regression",
+    "feature": "healthy_life_expectancy",
+    "importance": -0.0393,
+    "std": 0.0332
+  },
+  {
+    "model": "Linear regression",
+    "feature": "freedom",
+    "importance": 0.0186,
+    "std": 0.0219
+  },
+  {
+    "model": "Linear regression",
+    "feature": "generosity",
+    "importance": 0.0078,
+    "std": 0.0068
+  },
+  {
+    "model": "Linear regression",
+    "feature": "perceptions_of_corruption",
+    "importance": 0.0051,
+    "std": 0.0115
+  }
+]
