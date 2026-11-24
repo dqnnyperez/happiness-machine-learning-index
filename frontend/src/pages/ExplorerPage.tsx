@@ -19,8 +19,15 @@ export default function ExplorerPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const request = useRef(0);
+  const optionsRef = useRef<HTMLUListElement>(null);
   useEffect(() => { getCountries().then(setNames).catch(() => setError('Could not load the demo list. Reload the page to retry.')); }, []);
-  const matches = names.filter(name => name.toLowerCase().includes(query.trim().toLowerCase())).slice(0, 8);
+  const matches = names.filter(name => name.toLowerCase().includes(query.trim().toLowerCase()));
+  useEffect(() => {
+    if (open && active >= 0) {
+      const option = optionsRef.current?.children[active] as HTMLElement | undefined;
+      option?.scrollIntoView?.({ block: 'nearest' });
+    }
+  }, [active, open]);
   async function select(name: string) {
     const id = ++request.current;
     setQuery(name); setOpen(false); setActive(-1); setCountry(null); setError(''); setLoading(true);
@@ -37,13 +44,15 @@ export default function ExplorerPage() {
         <div className="search-row"><div className="search-control">
           <input id="country-search" role="combobox" aria-autocomplete="list" aria-expanded={open && matches.length > 0} aria-controls="country-options" aria-activedescendant={open && active >= 0 ? `country-${active}` : undefined} autoComplete="off" value={query} placeholder="Try Finland or South Korea" onFocus={() => setOpen(true)} onBlur={() => setOpen(false)} onChange={event => { setQuery(event.target.value); setOpen(true); setActive(-1); }} onKeyDown={event => {
             if (event.key === 'Escape') { setOpen(false); setActive(-1); }
+            if (event.key === 'Enter' && open && active >= 0) { event.preventDefault(); void select(matches[active]); }
             if (event.key === 'ArrowDown' || event.key === 'ArrowUp') { event.preventDefault(); setOpen(true); setActive(index => matches.length ? (event.key === 'ArrowDown' ? (index + 1) % matches.length : (index <= 0 ? matches.length - 1 : index - 1)) : -1); }
           }} />
-          {open && matches.length > 0 && <ul id="country-options" role="listbox" aria-label="Country suggestions">{matches.map((name, index) => <li id={`country-${index}`} role="option" aria-selected={active === index} key={name} className={active === index ? 'active' : ''} onMouseDown={event => event.preventDefault()} onClick={() => void select(name)}>{name}</li>)}</ul>}
+          {open && matches.length > 0 && <ul ref={optionsRef} id="country-options" role="listbox" aria-label="Country suggestions">{matches.map((name, index) => <li id={`country-${index}`} role="option" aria-selected={active === index} key={name} className={active === index ? 'active' : ''} onMouseDown={event => event.preventDefault()} onClick={() => void select(name)}>{name}</li>)}</ul>}
         </div><button type="submit" disabled={!query.trim() || loading}>Explore</button></div>
-        <p className="muted">Type part of a country name. Use arrow keys and Enter to choose a suggestion.</p>
+        <p className="muted">Type to filter countries, or scroll the list to browse. Use arrow keys and Enter to choose a suggestion.</p>
         {open && query.trim() && matches.length === 0 && <p role="status" className="muted">No matching countries in this demo. Try Finland or Korea.</p>}
       </form>
+
     </section>
     <div aria-live="polite" aria-busy={loading}>
       {loading && <p className="empty-panel" role="status">Loading country…</p>}

@@ -33,7 +33,7 @@ footer { padding: 24px 0; border-top: 1px solid #dde3d8; display: flex; justify-
 button { border: 0; border-radius: 8px; background: #294e3e; color: #fff; padding: 12px 20px; font: inherit; cursor: pointer; }
 button:disabled { opacity: .5; cursor: not-allowed; }
 input:focus-visible, button:focus-visible { outline: 3px solid #8baf78; outline-offset: 3px; }
-[role=listbox] { position: absolute; z-index: 2; width: 100%; margin: 5px 0 0; padding: 6px; list-style: none; background: white; border: 1px solid #d4ddcf; border-radius: 8px; box-shadow: 0 8px 24px #25382e15; }
+[role=listbox] { max-height: min(18rem, 45vh); overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; scrollbar-width: auto; scrollbar-color: #64816c #edf1e8; position: absolute; z-index: 2; width: 100%; margin: 5px 0 0; padding: 6px; list-style: none; background: white; border: 1px solid #d4ddcf; border-radius: 8px; box-shadow: 0 8px 24px #25382e15; }
 [role=option] { padding: 10px; border-radius: 5px; cursor: pointer; }
 [role=option]:hover, [role=option].active { background: #edf1df; }
 .score-card { margin-top: 24px; padding: 28px; border: 1px solid #294e3e; border-radius: 14px; background: #294e3e; color: white; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
@@ -52,3 +52,7 @@ tbody th { font-weight: 500; min-width: 150px; }
 .error-panel { border: 1px solid #bd6d53; padding: 20px; margin-top: 22px; border-radius: 12px; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 @media (max-width: 600px) { .score-card { flex-direction: column; align-items: flex-start; } .indicator-panel { padding: 18px; } button { padding: 12px; } }
+
+[role=listbox]::-webkit-scrollbar { width: 12px; }
+[role=listbox]::-webkit-scrollbar-track { background: #edf1e8; border-radius: 8px; }
+[role=listbox]::-webkit-scrollbar-thumb { background: #64816c; border-radius: 8px; border: 3px solid #edf1e8; }

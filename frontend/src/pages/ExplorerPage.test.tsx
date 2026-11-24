@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { cleanup, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import ExplorerPage from './ExplorerPage';
+import { getCountries } from '../api/client';
 
 afterEach(cleanup);
 describe('country explorer milestone', () => {
@@ -53,5 +54,23 @@ describe('country explorer milestone', () => {
     await screen.findByRole('option', { name: 'Finland' });
     await user.keyboard('{Escape}');
     expect(screen.queryByRole('listbox')).toBeNull();
+  });
+  it('shows all countries in the dropdown and lets users choose beyond the first eight', async () => {
+    const user = userEvent.setup(); render(<ExplorerPage />);
+    const names = await getCountries();
+    await user.click(screen.getByRole('combobox'));
+    const options = await screen.findAllByRole('option');
+    expect(options).toHaveLength(names.length);
+    expect(screen.queryByRole('slider')).toBeNull();
+    await user.click(screen.getByRole('option', { name: names[names.length - 1] }));
+    expect(within(await screen.findByLabelText('Reported happiness score')).getByText(names[names.length - 1])).toBeTruthy();
+  });
+  it('allows keyboard navigation beyond the first eight suggestions', async () => {
+    const user = userEvent.setup(); render(<ExplorerPage />);
+    const names = await getCountries();
+    await user.click(screen.getByRole('combobox'));
+    await screen.findAllByRole('option');
+    await user.keyboard('{ArrowDown>12}{Enter}');
+    expect(within(await screen.findByLabelText('Reported happiness score')).getByText(names[11])).toBeTruthy();
   });
 });
