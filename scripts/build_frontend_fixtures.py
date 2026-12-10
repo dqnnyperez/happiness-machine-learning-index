@@ -9,6 +9,9 @@ from sklearn.inspection import permutation_importance
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.svm import SVR
 
 SEED = 42
 FEATURES = [
@@ -87,6 +90,7 @@ def main():
         max_features=1.0, random_state=SEED, n_jobs=1,
     ).fit(x_sorted[train], y_sorted[train])
     linear = LinearRegression().fit(x_sorted[train], y_sorted[train])
+    svr = make_pipeline(StandardScaler(), SVR(kernel="rbf")).fit(x_sorted[train], y_sorted[train])
 
     team_results = json.loads((repo / "results" / "random_forest.json").read_text())
     model_metrics = [
@@ -94,10 +98,11 @@ def main():
         for row in team_results["metrics"]
     ]
     model_metrics.append(metrics("Linear regression", y_sorted[test], linear.predict(x_sorted[test])))
+    model_metrics.append(metrics("SVR", y_sorted[test], svr.predict(x_sorted[test])))
     model_metrics.sort(key=lambda row: row["rmse"])
 
     importance = []
-    for name, model in (("Random forest", forest), ("Linear regression", linear)):
+    for name, model in (("Random forest", forest), ("Linear regression", linear), ("SVR", svr)):
         result = permutation_importance(
             model, x_sorted[test], y_sorted[test], n_repeats=30, random_state=SEED,
             scoring="neg_root_mean_squared_error",

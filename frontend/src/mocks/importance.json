@@ -70,5 +70,41 @@
     "feature": "perceptions_of_corruption",
     "importance": 0.0051,
     "std": 0.0115
+  },
+  {
+    "model": "SVR",
+    "feature": "gdp_per_capita",
+    "importance": 0.1574,
+    "std": 0.0757
+  },
+  {
+    "model": "SVR",
+    "feature": "social_support",
+    "importance": 0.2154,
+    "std": 0.0672
+  },
+  {
+    "model": "SVR",
+    "feature": "healthy_life_expectancy",
+    "importance": 0.1594,
+    "std": 0.0652
+  },
+  {
+    "model": "SVR",
+    "feature": "freedom",
+    "importance": 0.1132,
+    "std": 0.0427
+  },
+  {
+    "model": "SVR",
+    "feature": "generosity",
+    "importance": -0.0011,
+    "std": 0.0228
+  },
+  {
+    "model": "SVR",
+    "feature": "perceptions_of_corruption",
+    "importance": 0.0196,
+    "std": 0.0204
   }
 ]
