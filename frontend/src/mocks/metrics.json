@@ -1,0 +1,26 @@
+[
+  {
+    "model": "SVR",
+    "r2": 0.7254,
+    "rmse": 0.5148,
+    "mae": 0.4117
+  },
+  {
+    "model": "Random forest",
+    "r2": 0.7089,
+    "rmse": 0.53,
+    "mae": 0.4366
+  },
+  {
+    "model": "Linear regression",
+    "r2": 0.614,
+    "rmse": 0.6103,
+    "mae": 0.502
+  },
+  {
+    "model": "Mean baseline",
+    "r2": -0.159,
+    "rmse": 1.0576,
+    "mae": 0.8824
+  }
+]

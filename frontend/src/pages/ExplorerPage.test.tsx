@@ -10,7 +10,7 @@ describe('country explorer milestone', () => {
   it('starts with an empty state and identifies the partial local dataset', () => {
     render(<ExplorerPage />);
     expect(screen.getByText('Every country has a story')).toBeTruthy();
-    expect(screen.getByText(/Uses 99 country rows/)).toBeTruthy();
+    expect(screen.getByText(/Uses all 156 country rows/)).toBeTruthy();
     expect(screen.queryByLabelText('Reported happiness score')).toBeNull();
   });
   it('selects Finland using partial search and the keyboard, with six defined indicators', async () => {

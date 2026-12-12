@@ -1,0 +1,34 @@
+import React from 'react';
+import { afterEach, describe, expect, it } from 'vitest';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import WhatIfPanel from './WhatIfPanel';
+import { getCountry, predict } from '../api/client';
+
+afterEach(cleanup);
+
+describe('what-if panel', () => {
+  it('starts each slider at the country values and shows both scores', async () => {
+    const finland = await getCountry('Finland');
+    render(<WhatIfPanel country={finland} />);
+    expect(screen.getAllByRole('slider')).toHaveLength(6);
+    expect((screen.getByLabelText('GDP per capita') as HTMLInputElement).value).toBe('1.34');
+    expect(screen.getByText('7.769')).toBeTruthy();
+    expect(screen.getByTestId('estimate').textContent).toBe(predict(finland.indicators).toFixed(3));
+    expect((screen.getByRole('button', { name: 'Reset' }) as HTMLButtonElement).disabled).toBe(true);
+  });
+
+  it('updates the estimate when a slider moves and restores it on reset', async () => {
+    const finland = await getCountry('Finland');
+    render(<WhatIfPanel country={finland} />);
+    const start = screen.getByTestId('estimate').textContent;
+
+    fireEvent.change(screen.getByLabelText('Social support'), { target: { value: '0.5' } });
+    const lowered = predict({ ...finland.indicators, social_support: 0.5 }).toFixed(3);
+    expect(screen.getByTestId('estimate').textContent).toBe(lowered);
+    expect(lowered).not.toBe(start);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    expect(screen.getByTestId('estimate').textContent).toBe(start);
+    expect((screen.getByLabelText('Social support') as HTMLInputElement).value).toBe('1.587');
+  });
+});

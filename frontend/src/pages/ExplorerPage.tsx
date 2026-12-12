@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { getCountries, getCountry, type Country } from '../api/client';
+import WhatIfPanel from '../components/WhatIfPanel';
 
 const features: { name: keyof Country['indicators']; label: string; definition: string }[] = [
   { name: 'gdp_per_capita', label: 'GDP per capita', definition: 'Contribution associated with economic output per person; not GDP in dollars.' },
@@ -37,7 +38,7 @@ export default function ExplorerPage() {
   }
   return <>
     <div className="page-heading"><p className="eyebrow">COUNTRY EXPLORER</p><h1>A closer look at happiness.</h1><p className="intro">Explore a country's reported happiness score and the six indicators that help put it in context.</p></div>
-    <aside className="demo-banner"><strong>Local demo · 2019</strong> Uses 99 country rows supplied in the team conversation. This is a partial dataset; backend integration is pending.</aside>
+    <aside className="demo-banner"><strong>Local demo · 2019</strong> Uses all 156 country rows from 2019.csv. Backend integration is pending.</aside>
     <section className="search-panel" aria-labelledby="search-heading">
       <form onSubmit={event => { event.preventDefault(); void select(open && active >= 0 ? matches[active] : query.trim()); }}>
         <label id="search-heading" htmlFor="country-search">Find a country</label>
@@ -62,6 +63,7 @@ export default function ExplorerPage() {
         <section className="indicator-panel" aria-labelledby="indicators-heading"><h2 id="indicators-heading">Six indicators</h2><p className="muted">These are contribution values from the provided 2019 table, not raw measurements. They do not establish causation.</p>
           <div className="table-scroll"><table><caption className="sr-only">Indicators for {country.name}, {country.year}</caption><thead><tr><th scope="col">Indicator</th><th scope="col">Value</th><th scope="col">Unit</th><th scope="col">What it means</th></tr></thead><tbody>{features.map(feature => <tr key={feature.name}><th scope="row">{feature.label}</th><td>{country.indicators[feature.name].toFixed(3)}</td><td>Score contribution</td><td>{feature.definition}</td></tr>)}</tbody></table></div>
         </section>
+        <WhatIfPanel key={country.name} country={country} />
       </>}
       {!loading && !error && !country && <section className="empty-panel"><span className="empty-icon" aria-hidden="true">◎</span><h2>Every country has a story</h2><p>Choose a country above to see its reported score, year, and indicators.</p></section>}
     </div>
