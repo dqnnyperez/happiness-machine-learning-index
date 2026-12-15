@@ -22,7 +22,7 @@ describe('country explorer milestone', () => {
     expect(within(score).getByText('Finland')).toBeTruthy();
     expect(within(score).getByText('7.769')).toBeTruthy();
     expect(within(score).getByText('REPORTED · 2019')).toBeTruthy();
-    expect(screen.getAllByRole('row')).toHaveLength(7);
+    expect(within(screen.getByRole('table', { name: /Indicators for/ })).getAllByRole('row')).toHaveLength(7);
     expect(screen.getAllByText('Score contribution')).toHaveLength(6);
     expect(screen.getByText(/not GDP in dollars/)).toBeTruthy();
     expect(screen.getByText(/not a number of years/)).toBeTruthy();

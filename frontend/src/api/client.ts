@@ -1,6 +1,6 @@
 import records from '../mocks/countries.json';
 import featureRecords from '../mocks/features.json';
-import predictModel from '../mocks/predictModel.json';
+import comparison from '../mocks/comparisonModels.json';
 import forest from '../mocks/randomForest.json';
 
 export type Country = typeof records[number];
@@ -21,7 +21,10 @@ export async function getCountry(name: string): Promise<Country> {
 
 export const features = featureRecords as Feature[];
 
-export type PredictionModel = 'random-forest' | 'linear-regression';
+export type PredictionModel = 'random-forest' | 'linear-regression' | 'ridge' | 'lasso' | 'elastic-net' | 'decision-tree' | 'svr' | 'mean-baseline';
+export const predictionModels = [{ id: 'random-forest', name: 'Random forest (300 trees)' }, ...comparison.models.map(model => ({id: model.id, name: model.name}))] as {id: PredictionModel; name: string}[];
+export const modelMetrics = comparison.metrics;
+export const modelTraining = comparison.training;
 export const predictionModelName = forest.model;
 
 export function predict(values: Indicators, model: PredictionModel = 'random-forest'): number {
@@ -38,9 +41,27 @@ export function predict(values: Indicators, model: PredictionModel = 'random-for
     }
     return Math.min(10, Math.max(0, total / forest.trees.length));
   }
-  let score = predictModel.intercept;
-  for (const feature of features) {
-    score += predictModel.coefficients[feature.name] * values[feature.name];
+  const fitted = comparison.models.find(item => item.id === model)!;
+  const inputs = comparison.features.map(name => values[name as FeatureName]);
+  let score: number;
+  if (fitted.kind === 'tree') {
+    const tree = fitted as unknown as {left: number[]; right: number[]; feature: number[]; threshold: number[]; value: number[]};
+    let node = 0;
+    while (tree.left[node] !== -1) {
+      node = Math.fround(inputs[tree.feature[node]]) <= tree.threshold[node] ? tree.left[node] : tree.right[node];
+    }
+    score = tree.value[node];
+  } else if (fitted.kind === 'svr') {
+    const svr = fitted as unknown as {mean: number[]; scale: number[]; support: number[][]; dual: number[]; gamma: number; intercept: number};
+    const scaled = inputs.map((value, i) => (value - svr.mean[i]) / svr.scale[i]);
+    score = svr.intercept;
+    svr.support.forEach((support, i) => {
+      const distance = support.reduce((sum, value, j) => sum + (scaled[j] - value) ** 2, 0);
+      score += svr.dual[i] * Math.exp(-svr.gamma * distance);
+    });
+  } else {
+    const linear = fitted as unknown as {intercept: number; coefficients: number[]};
+    score = linear.intercept + inputs.reduce((sum, value, i) => sum + value * linear.coefficients[i], 0);
   }
   return Math.min(10, Math.max(0, score));
 }
