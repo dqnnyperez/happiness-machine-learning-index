@@ -47,15 +47,19 @@ def load_data(path):
     return np.array(countries)[order], np.array(features)[order], np.array(scores)[order]
 
 
+def create_model():
+    return RandomForestRegressor(
+        n_estimators=300, max_depth=6, min_samples_leaf=3,
+        max_features=1.0, random_state=SEED, n_jobs=1,
+    )
+
+
 def evaluate(path):
     countries, features, scores = load_data(path)
     train, test = train_test_split(np.arange(len(scores)), test_size=0.2, random_state=SEED)
     models = {
         "Mean baseline": DummyRegressor(strategy="mean"),
-        "Random forest": RandomForestRegressor(
-            n_estimators=300, max_depth=6, min_samples_leaf=3,
-            max_features=1.0, random_state=SEED, n_jobs=1,
-        ),
+        "Random forest": create_model(),
     }
     results = []
     predictions = {}

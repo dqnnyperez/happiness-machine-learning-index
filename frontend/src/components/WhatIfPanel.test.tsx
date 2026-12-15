@@ -7,6 +7,19 @@ import { getCountry, predict } from '../api/client';
 afterEach(cleanup);
 
 describe('what-if panel', () => {
+  it('defaults to random forest and allows switching models after changing an input', async () => {
+    const finland = await getCountry('Finland');
+    render(<WhatIfPanel country={finland} />);
+    const selector = screen.getByLabelText('Prediction model') as HTMLSelectElement;
+    expect(selector.value).toBe('random-forest');
+    fireEvent.change(screen.getByLabelText('Social support'), { target: { value: '0.5' } });
+    const inputs = { ...finland.indicators, social_support: 0.5 };
+    expect(screen.getByTestId('estimate').textContent).toBe(predict(inputs).toFixed(3));
+    fireEvent.change(selector, { target: { value: 'linear-regression' } });
+    expect(screen.getByTestId('estimate').textContent).toBe(predict(inputs, 'linear-regression').toFixed(3));
+    fireEvent.change(selector, { target: { value: 'random-forest' } });
+    expect(screen.getByTestId('estimate').textContent).toBe(predict(inputs).toFixed(3));
+  });
   it('starts each slider at the country values and shows both scores', async () => {
     const finland = await getCountry('Finland');
     render(<WhatIfPanel country={finland} />);

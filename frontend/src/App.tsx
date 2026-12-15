@@ -11,7 +11,7 @@ export default function App() {
         <span className="project-label">CS 222 · Team project</span>
       </header>
       <main id="main-content"><ExplorerPage /></main>
-      <footer>Happiness Machine Learning Index <span>Frontend · Local demo</span></footer>
+      <footer>Happiness Machine Learning Index <span>Interactive model demo</span></footer>
     </div>
   );
 }
