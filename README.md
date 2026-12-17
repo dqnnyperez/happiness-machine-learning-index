@@ -168,5 +168,5 @@ Run from the repository root so that `2019.csv` can be found. The R scripts repo
 |---|---|---|
 | Danny Perez | [dqnnyperez](https://github.com/dqnnyperez) | Repository setup and team workflow, frontend plan, early Country Explorer page |
 | Richard Peterson | [richiepeterson](https://github.com/richiepeterson) | Linear regression models (OLS, Ridge, Lasso, ElasticNet) and the random forest pipeline |
-| Pratibaa Prabhakaran | [Prappies](https://github.com/Prappies) | Data pipeline and feature definitions for `2019.csv` |
+| Pratibaa Prabhakaran | [Prappies](https://github.com/Prappies) | Decision Tree Model and Data pipeline and feature definitions Implementer |
 | Arnav Bansal | [Aasa06](https://github.com/Aasa06) | What-if panel, SVR model, frontend data fixtures (`build_frontend_fixtures.py`) and frontend tests |
