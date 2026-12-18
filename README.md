@@ -166,7 +166,7 @@ Run from the repository root so that `2019.csv` can be found. The R scripts repo
 
 | Member | GitHub | Main contributions |
 |---|---|---|
-| Danny Perez | [dqnnyperez](https://github.com/dqnnyperez) | Repository setup and team workflow, frontend plan, early Country Explorer page |
-| Richard Peterson | [richiepeterson](https://github.com/richiepeterson) | Linear regression models (OLS, Ridge, Lasso, ElasticNet) and the random forest pipeline |
-| Pratibaa Prabhakaran | [Prappies](https://github.com/Prappies) | Decision Tree Model and Data pipeline and feature definitions Implementer |
-| Arnav Bansal | [Aasa06](https://github.com/Aasa06) | What-if panel, SVR model, frontend data fixtures (`build_frontend_fixtures.py`) and frontend tests |
+| Danny Perez | [dqnnyperez](https://github.com/dqnnyperez) | Repository setup and team workflow; initial React/TypeScript frontend and Country Explorer; What-if panel (shared with Arnav); random forest pipeline and tests; model export scripts and browser integration; Python-to-browser prediction comparison tests |
+| Richard Peterson | [richiepeterson](https://github.com/richiepeterson) | Early OLS and Ridge exploration in R; Python OLS, Ridge, Lasso, and ElasticNet pipeline; linear-model evaluation outputs and tests |
+| Pratibaa Prabhakaran | [Prappies](https://github.com/Prappies) | Data collection and cleaning for the HDI, GDP, and wages datasets; exploratory data pipeline and decision-tree work in `all_csv/` |
+| Arnav Bansal | [Aasa06](https://github.com/Aasa06) | SVR model; What-if panel (shared with Danny) |
